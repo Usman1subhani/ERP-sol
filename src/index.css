@@ -1,0 +1,57 @@
+/* simpebar styles */
+@import 'simplebar-react/dist/simplebar.min.css';
+
+@import 'simplebar-react/dist/simplebar.min.css';
+
+
+/* Fix modal z-index issues */
+.MuiModal-root {
+  z-index: 9999 !important;
+}
+
+/* Ensure modal backdrop covers everything */
+.MuiBackdrop-root {
+  background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Fix for Material Tailwind modals */
+body {
+  position: relative;
+}
+
+/* Ensure modals are above everything */
+.fixed {
+  position: fixed !important;
+}
+
+/* Hide body overflow when modal is open */
+body.modal-open {
+  overflow: hidden;
+}
+
+/* apex chart styles */
+.apexcharts-legend-marker {
+  margin-right: 8px !important;
+}
+
+.apexcharts-legend-text {
+  padding-right: 4px;
+}
+
+.apexcharts-canvas .apexcharts-svg {
+  background: transparent !important;
+}
+
+/* If .apexcharts-tooltip-title is missing */
+.apexcharts-tooltip:not(:has(.apexcharts-tooltip-title))>.apexcharts-active {
+  padding-bottom: 0;
+}
+
+/* If .apexcharts-tooltip-title is present but empty */
+.apexcharts-tooltip:has(.apexcharts-tooltip-title:empty)>.apexcharts-active {
+  padding-bottom: 0;
+}
+
+.apexcharts-tooltip-text-y-label:empty+.apexcharts-tooltip-text-y-value {
+  margin-left: 0;
+}
